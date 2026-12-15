@@ -3,31 +3,44 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="stylesheet" href="./css/reset.css" />
     <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/lenis@1.3.30/dist/lenis.css"
+    />
 
     <title>Ilia P.</title>
   </head>
+
   <body>
     <div class="container">
       <div class="photo">
         <img
-          class="photo"
+          class="photo-image"
           src="./assets/images/Frame 21.png"
           alt="Ilia P."
           data-pixel
         />
       </div>
+
       <section class="about">
         <p>Ilia P.</p>
         <p>Product Designer</p>
       </section>
+
       <section class="links">
         <a href="mailto:ipzrev@gmail.com">E-mail</a>
         <a href="https://t.me/ipzrev" target="_blank" rel="noopener noreferrer"
           >Telegram</a
         >
-        <a href="./assets/files/Ilia_Puzyrev_CV.pdf" target="_blank">CV</a>
+        <a
+          href="./assets/files/Ilia_Puzyrev_CV.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          >CV</a
+        >
       </section>
 
       <section class="projects">
@@ -46,23 +59,32 @@
               </video>
             </a>
           </div>
+
           <div class="project-info">
-            <a href="https://e-champs.com/" target="_blank">e-Champs</a>
+            <a
+              href="https://e-champs.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >e-Champs</a
+            >
             <p class="tag">Coming soon...</p>
           </div>
         </div>
 
         <div class="project">
           <div class="project-cover">
-            <a href="./franc.html" target="_blank">
+            <a href="./franc.html">
               <video autoplay muted loop playsinline>
                 <source src="./assets/videos/Comp 1.webm" type="video/webm" />
               </video>
             </a>
           </div>
+
           <div class="project-info">
             <a
               href="https://apps.apple.com/us/app/franc-currency-converter/id6772807995?l=ru"
+              target="_blank"
+              rel="noopener noreferrer"
               >Franc</a
             >
             <a href="./franc.html">Case</a>
@@ -71,22 +93,38 @@
 
         <div class="project">
           <div class="project-cover">
-            <a href=""><img src="./assets/images/Заглушка.jpg" alt="" /></a>
+            <a href="#">
+              <img src="./assets/images/Заглушка.jpg" alt="" />
+            </a>
           </div>
+
           <div class="project-info">
-            <a href="https://e-champs.com/" target="_blank"
+            <a
+              href="https://e-champs.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               >Krasnenkaya Rechka</a
             >
             <a href="#">Case</a>
           </div>
         </div>
       </section>
+
       <footer>
         <p>© 2026 Ilia P.</p>
-        <a href="https://github.com/ipzrev" target="_blank">GitHub</a>
+        <a
+          href="https://github.com/ipzrev"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub</a
+        >
       </footer>
     </div>
 
+    <!-- Lenis -->
+    <script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
+
+    <!-- Custom scripts -->
     <script src="./js/scripts.js"></script>
   </body>
 </html>
