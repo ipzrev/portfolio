@@ -22,6 +22,10 @@
   box-sizing: border-box;
 }
 
+html {
+  overflow-y: scroll;
+}
+
 body {
   background-color: var(--color-background);
   display: flex;
@@ -54,12 +58,14 @@ a {
 
 .container {
   width: 700px;
+  padding-inline: 16px;
+  padding-top: var(--space-5xl);
 }
 
 /* секции */
 
 .about {
-  padding-top: var(--space-4xl);
+  padding-top: var(--space-lg);
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
@@ -84,7 +90,13 @@ footer {
   flex-direction: row;
   justify-content: space-between;
   padding-top: var(--space-5xl);
-  padding-bottom: var(--space-4xl);
+  padding-bottom: var(--space-5xl);
+}
+
+.case {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
 }
 
 /* элементы */
@@ -93,6 +105,13 @@ footer {
   height: 1px;
   width: 100%;
   background-color: var(--color-divider);
+}
+
+.photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 46px;
+  corner-shape: squircle;
 }
 
 .project {
@@ -114,8 +133,15 @@ footer {
   object-position: center;
 }
 
+.project-cover video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .project-info {
-  padding-top: var(--space-md);
+  padding-top: var(--space-lg);
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -123,4 +149,8 @@ footer {
 
 .tag {
   opacity: 40%;
+}
+
+.navigation {
+  padding-bottom: var(--space-3xl);
 }
