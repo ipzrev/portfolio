@@ -154,22 +154,24 @@ img {
   transition: opacity 0.3s ease;
 }
 
-.project-light figcaption {
-  background-color: rgb(255 255 255 / 40%);
-}
-
 @media (hover: hover) {
   .project:hover img {
     filter: blur(16px);
   }
 
-  .project-light:hover img {
-    filter: none;
-  }
-
   .project:hover figcaption {
     opacity: 100%;
   }
+}
+
+/* placeholder */
+
+.placeholder {
+  flex-shrink: 0;
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  background-color: #ffffff;
+  opacity: 40%;
 }
 
 .divider {
