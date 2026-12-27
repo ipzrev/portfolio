@@ -10,6 +10,23 @@ categoryLinks.forEach((link) => {
   });
 });
 
+// скролл ленты из любой точки страницы
+const content = document.querySelector(".content");
+
+window.addEventListener(
+  "wheel",
+  (event) => {
+    // над самой лентой работает обычный скролл, ctrl + колесо — это зум
+    if (event.ctrlKey || content.contains(event.target)) return;
+
+    event.preventDefault();
+    // некоторые браузеры отдают прокрутку в строках, а не в пикселях
+    const step = event.deltaMode === 1 ? 16 : 1;
+    content.scrollTop += event.deltaY * step;
+  },
+  { passive: false },
+);
+
 const lenis = new Lenis({
   wrapper: document.querySelector(".container"),
   content: document.querySelector(".content"),
