@@ -164,14 +164,13 @@ img {
   }
 }
 
-/* placeholder */
+/* content footer */
 
-.placeholder {
+.content-footer {
   flex-shrink: 0;
   width: 100%;
-  aspect-ratio: 8 / 5;
-  background-color: #ffffff;
-  opacity: 10%;
+  aspect-ratio: 16 / 5; /* половина высоты изображения */
+  background-color: rgb(255 255 255 / 5%);
 }
 
 .divider {
