@@ -132,9 +132,7 @@ img {
 
 .project img {
   width: 100%;
-  transition:
-    filter 0.3s ease,
-    transform 0.3s ease;
+  transition: filter 0.3s ease;
 }
 
 .project figcaption {
@@ -159,7 +157,6 @@ img {
 @media (hover: hover) {
   .project:hover img {
     filter: blur(16px);
-    transform: scale(1.08);
   }
 
   .project:hover figcaption {
