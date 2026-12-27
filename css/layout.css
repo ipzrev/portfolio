@@ -154,9 +154,17 @@ img {
   transition: opacity 0.3s ease;
 }
 
+.project-light figcaption {
+  background-color: rgb(255 255 255 / 40%);
+}
+
 @media (hover: hover) {
   .project:hover img {
     filter: blur(16px);
+  }
+
+  .project-light:hover img {
+    filter: none;
   }
 
   .project:hover figcaption {
