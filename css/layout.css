@@ -60,18 +60,30 @@ img {
 /* navbar */
 
 .navbar {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
 
   flex-shrink: 0;
+}
+
+.navbar > a {
+  justify-self: end;
 }
 
 .navbar-links {
   display: flex;
   flex-direction: row;
   gap: var(--space-xl);
+}
+
+.navbar-links a {
+  opacity: 40%;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-links a.active {
+  opacity: 100%;
 }
 
 /* container */

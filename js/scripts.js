@@ -1,3 +1,15 @@
+// выбор категории в шапке
+const categoryLinks = document.querySelectorAll(".navbar-links a");
+
+categoryLinks.forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    categoryLinks.forEach((item) => {
+      item.classList.toggle("active", item === link);
+    });
+  });
+});
+
 const lenis = new Lenis({
   wrapper: document.querySelector(".container"),
   content: document.querySelector(".content"),
