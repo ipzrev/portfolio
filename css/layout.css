@@ -93,6 +93,9 @@ img {
 /* container */
 
 .container {
+  position: relative;
+  z-index: 20; /* лента лежит поверх нижней линии */
+
   width: 100%;
   max-width: 800px;
 
@@ -181,7 +184,7 @@ img {
 .content-footer {
   flex-shrink: 0;
   width: 100%;
-  height: 100px;
+  height: 116px; /* верхний край совпадает с нижней линией */
   background-color: rgb(255 255 255 / 5%);
 }
 
